@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 176" width="100%" role="img" aria-label="read-sync project card">
+  <defs>
+    <linearGradient id="card-accent-read-sync" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f59b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0077ff" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="card-clip-read-sync">
+      <rect x="2" y="2" width="586" height="172" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.30; }
+      50% { opacity: 0.55; }
+    }
+    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    .glow-pulse { animation: glowPulse 4s ease-in-out infinite; }
+  </style>
+  <!-- Card Surface -->
+  <rect x="2" y="2" width="586" height="172" rx="10" fill="#08080a" stroke="#182234" stroke-width="1.5"/>
+  <g clip-path="url(#card-clip-read-sync)">
+    <rect x="2" y="2" width="586" height="4" fill="url(#card-accent-read-sync)"/>
+  </g>
+
+  <!-- Header -->
+  <circle cx="29" cy="34" r="5" fill="#00f59b"/>
+  <text x="44" y="39" class="mono" font-size="16" font-weight="700" fill="#ffffff">read-sync</text>
+
+  <!-- Language Pill -->
+  <rect x="495" y="22" width="71" height="24" rx="12" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.75" stroke-width="1"/>
+  <text x="530.5" y="38" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00f59b">Python</text>
+
+  <!-- Description -->
+  <text x="24" y="74" class="sans" font-size="13.5" fill="#e6edf3">High-performance terminal manga &amp; webtoon reader</text>
+  <text x="24" y="95" class="sans" font-size="13.5" fill="#94a3b8">64x prefetch, Kitty/Sixel GPU rendering &amp; OPDS server</text>
+
+  <!-- Footer Tags & Action -->
+  <rect x="24" y="128" width="80" height="24" rx="6" fill="#141e2e" stroke="#232d3f" stroke-width="1"/>
+  <text x="64.0" y="144" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Terminal</text>
+  <rect x="112" y="128" width="101" height="24" rx="6" fill="#141e2e" stroke="#232d3f" stroke-width="1"/>
+  <text x="162.5" y="144" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Kitty/Sixel</text>
+  <rect x="221" y="128" width="72" height="24" rx="6" fill="#141e2e" stroke="#232d3f" stroke-width="1"/>
+  <text x="257.0" y="144" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">QuickJS</text>
+  <rect x="301" y="128" width="51" height="24" rx="6" fill="#141e2e" stroke="#232d3f" stroke-width="1"/>
+  <text x="326.5" y="144" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">OPDS</text>
+  <text x="566" y="144" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#00f59b">↗ view repo</text>
+</svg>

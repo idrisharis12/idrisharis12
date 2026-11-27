@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="100%" role="img" aria-label="Blakie Tech Arsenal Matrix">
+  <defs>
+    <linearGradient id="hypr-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0077ff" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="title-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0faff"/>
+      <stop offset="55%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#0077ff"/>
+    </linearGradient>
+    <linearGradient id="horizon-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040405" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cyan-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  <clipPath id="stack-clip"><rect x="2" y="2" width="1196" height="32" rx="9"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.30; }
+      50% { opacity: 0.55; }
+    }
+    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    .glow-pulse { animation: glowPulse 4s ease-in-out infinite; }
+  </style>
+  <rect x="2" y="2" width="1196" height="232" rx="10" fill="#08080a" stroke="url(#hypr-border)" stroke-width="2"/>
+  <g clip-path="url(#stack-clip)">
+    <rect x="2" y="2" width="1196" height="32" fill="#101216"/>
+  </g>
+  <line x1="2" y1="34" x2="1198" y2="34" stroke="#182234" stroke-width="1"/>
+  <circle cx="24" cy="18" r="5" fill="#ff3864"/>
+  <circle cx="42" cy="18" r="5" fill="#ffd13b"/>
+  <circle cx="60" cy="18" r="5" fill="#00f59b"/>
+  <text x="600" y="22" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">blakie@omarchy: ~/arsenal — tech stack</text>
+  <text x="26" y="78" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#00f0ff">LANGUAGES</text>
+  <rect x="152" y="60" width="77" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="190.5" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Python</text>
+  <rect x="239" y="60" width="46" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="262.0" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Go</text>
+  <rect x="295" y="60" width="92" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="341.0" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">GDScript</text>
+  <rect x="397" y="60" width="108" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="451.0" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Bash / Zsh</text>
+  <rect x="515" y="60" width="53" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="541.5" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">SQL</text>
+  <rect x="578" y="60" width="108" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="632.0" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">JavaScript</text>
+  <rect x="696" y="60" width="53" height="26" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="722.5" y="77" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Nix</text>
+  <text x="26" y="120" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#ff3864">SECURITY</text>
+  <rect x="152" y="102" width="100" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="202.0" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Web Recon</text>
+  <rect x="262" y="102" width="163" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="343.5" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">OSINT &amp; Pipelines</text>
+  <rect x="435" y="102" width="100" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="485.0" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">OWASP ZAP</text>
+  <rect x="545" y="102" width="69" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="579.5" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Wazuh</text>
+  <rect x="624" y="102" width="163" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="705.5" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">BLE / Reverse Eng</text>
+  <rect x="797" y="102" width="61" height="26" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="827.5" y="119" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">CTFd</text>
+  <text x="26" y="162" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#00f59b">SYSTEMS</text>
+  <rect x="152" y="144" width="131" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="217.5" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Omarchy Linux</text>
+  <rect x="293" y="144" width="108" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="347.0" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Arch Linux</text>
+  <rect x="411" y="144" width="92" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="457.0" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Hyprland</text>
+  <rect x="513" y="144" width="85" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="555.5" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Wayland</text>
+  <rect x="608" y="144" width="131" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="673.5" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Kitty / Sixel</text>
+  <rect x="749" y="144" width="77" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="787.5" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Docker</text>
+  <rect x="836" y="144" width="139" height="26" rx="6" fill="#141e2e" stroke="#00f59b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="905.5" y="161" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">GitHub Actions</text>
+  <text x="26" y="204" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#a855f7">GAME &amp; AI</text>
+  <rect x="152" y="186" width="85" height="26" rx="6" fill="#141e2e" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="194.5" y="203" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Godot 4</text>
+  <rect x="247" y="186" width="178" height="26" rx="6" fill="#141e2e" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="336.0" y="203" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Shaders &amp; Pixel Art</text>
+  <rect x="435" y="186" width="131" height="26" rx="6" fill="#141e2e" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="500.5" y="203" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">Bubbletea TUI</text>
+  <rect x="576" y="186" width="85" height="26" rx="6" fill="#141e2e" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="618.5" y="203" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">FastAPI</text>
+  <rect x="671" y="186" width="116" height="26" rx="6" fill="#141e2e" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="729.0" y="203" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e6edf3">LLM Tooling</text>
+</svg>

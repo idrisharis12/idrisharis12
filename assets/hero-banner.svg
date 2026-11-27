@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-label="Blakie Dark Cyber Omarchy OS Hero Banner">
+  <defs>
+    <linearGradient id="hypr-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0077ff" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="title-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0faff"/>
+      <stop offset="55%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#0077ff"/>
+    </linearGradient>
+    <linearGradient id="horizon-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040405" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cyan-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="canvas-clip">
+      <rect x="1" y="1" width="1198" height="398" rx="11"/>
+    </clipPath>
+    <clipPath id="win-title-clip">
+      <rect x="65" y="53" width="1070" height="31" rx="9"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.30; }
+      50% { opacity: 0.55; }
+    }
+    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    .glow-pulse { animation: glowPulse 4s ease-in-out infinite; }
+  </style>
+  <!-- Outer Obsidian Canvas -->
+  <rect x="1" y="1" width="1198" height="398" rx="12" fill="#040405" stroke="#182234" stroke-width="1.5"/>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Horizon Glow + Perspective Cyber Grid -->
+    <rect x="0" y="254" width="1200" height="40" fill="url(#horizon-fade)"/>
+    <g>
+      <line x1="0" y1="294" x2="1200" y2="294" stroke="#00f0ff" stroke-opacity="0.4" stroke-width="1"/>
+      <line x1="0" y1="304" x2="1200" y2="304" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="317" x2="1200" y2="317" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="333" x2="1200" y2="333" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="352" x2="1200" y2="352" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="374" x2="1200" y2="374" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="398" x2="1200" y2="398" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="-120" y1="294" x2="-890.9" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="-60" y1="294" x2="-766.7" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="0" y1="294" x2="-642.4" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="60" y1="294" x2="-518.2" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="120" y1="294" x2="-393.9" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="180" y1="294" x2="-269.7" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="240" y1="294" x2="-145.5" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="300" y1="294" x2="-21.2" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="360" y1="294" x2="103.0" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="420" y1="294" x2="227.3" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="480" y1="294" x2="351.5" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="540" y1="294" x2="475.8" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="600" y1="294" x2="600.0" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="660" y1="294" x2="724.2" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="720" y1="294" x2="848.5" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="780" y1="294" x2="972.7" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="840" y1="294" x2="1097.0" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="900" y1="294" x2="1221.2" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="960" y1="294" x2="1345.5" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1020" y1="294" x2="1469.7" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1080" y1="294" x2="1593.9" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1140" y1="294" x2="1718.2" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1200" y1="294" x2="1842.4" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1260" y1="294" x2="1966.7" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="1320" y1="294" x2="2090.9" y2="400" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+    </g>
+
+    <!-- Top Omarchy Bar -->
+    <rect x="0" y="0" width="1200" height="32" fill="#08080a"/>
+    <line x1="0" y1="32" x2="1200" y2="32" stroke="#182234" stroke-width="1"/>
+      <rect x="16" y="6" width="20" height="20" rx="4" fill="#00f0ff"/>
+      <text x="26" y="20" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#040405">1</text>
+      <text x="52" y="20" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#5c6b7e">2</text>
+      <text x="78" y="20" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#5c6b7e">3</text>
+      <text x="104" y="20" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#5c6b7e">4</text>
+      <text x="130" y="20" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#5c6b7e">5</text>
+    <text x="600" y="20" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="#94a3b8">BLAKIE // OMARCHY OS — DARK CYBER</text>
+    <circle cx="956" cy="16" r="3.5" fill="#00f59b" class="pulse-dot"/>
+    <text x="1182" y="20" text-anchor="end" class="mono" font-size="11" fill="#00f0ff">ONLINE · THEME: BLAKIE · UTC+8</text>
+  </g>
+
+  <!-- Centered Hyprland Terminal Window -->
+  <rect x="64" y="52" width="1072" height="312" rx="10" fill="none" stroke="url(#hypr-border)" stroke-width="4" filter="url(#soft-glow)" class="glow-pulse"/>
+  <rect x="64" y="52" width="1072" height="312" rx="10" fill="#08080a" fill-opacity="0.96" stroke="url(#hypr-border)" stroke-width="2"/>
+
+  <!-- Window Titlebar -->
+  <g clip-path="url(#win-title-clip)">
+    <rect x="65" y="53" width="1070" height="31" fill="#101216"/>
+  </g>
+  <line x1="65" y1="84" x2="1135" y2="84" stroke="#182234" stroke-width="1"/>
+  <circle cx="88" cy="68" r="5" fill="#ff3864"/>
+  <circle cx="106" cy="68" r="5" fill="#ffd13b"/>
+  <circle cx="124" cy="68" r="5" fill="#00f59b"/>
+  <text x="600" y="72" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">blakie@omarchy: ~ (blakie-dark-cyber)</text>
+
+  <!-- Center Vertical Divider -->
+  <line x1="606" y1="104" x2="606" y2="342" stroke="#182234" stroke-width="1"/>
+
+  <!-- Left Pane: Unlock-Style Cyber Emblem & Identity -->
+  <g>
+    <circle cx="104" cy="142" r="3" fill="#00f0ff" filter="url(#cyan-glow)"/>
+    <path d="M 128 112 H 116 V 172 H 128" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 452 112 H 464 V 172 H 452" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="476" cy="142" r="3" fill="#00f0ff" filter="url(#cyan-glow)"/>
+
+    <text x="294" y="156" text-anchor="middle" class="mono" font-size="40" font-weight="800" letter-spacing="8" fill="#00f0ff" opacity="0.40" filter="url(#soft-glow)">BLAKIE</text>
+    <text x="294" y="156" text-anchor="middle" class="mono" font-size="40" font-weight="800" letter-spacing="8" fill="url(#title-cyan)">BLAKIE</text>
+    <text x="290" y="194" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.5" fill="#70f5ff">// SECURE CORE SYSTEM //</text>
+
+    <text x="96" y="226" class="sans" font-size="13.5" font-weight="700" fill="#e6edf3">Security Researcher · CLI Systems · Godot 4 Game Dev</text>
+    <text x="96" y="248" class="sans" font-size="12" fill="#94a3b8">Building fast terminal tools, recon pipelines &amp; indie games</text>
+
+    <rect x="96" y="264" width="123" height="24" rx="6" fill="#141e2e" stroke="#00f0ff" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="157.5" y="280" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#00f0ff">Omarchy Linux</text>
+    <rect x="229" y="264" width="85" height="24" rx="6" fill="#141e2e" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="271.5" y="280" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#38bdf8">Hyprland</text>
+    <rect x="324" y="264" width="146" height="24" rx="6" fill="#141e2e" stroke="#ff3864" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="397.0" y="280" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ff3864">Anarchy Security</text>
+    <rect x="96" y="308" width="34" height="20" rx="4" fill="#08080a" stroke="#5c6b7e" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="138" y="308" width="34" height="20" rx="4" fill="#00f0ff" stroke="#00f0ff" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="180" y="308" width="34" height="20" rx="4" fill="#38bdf8" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="222" y="308" width="34" height="20" rx="4" fill="#00f59b" stroke="#00f59b" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="264" y="308" width="34" height="20" rx="4" fill="#ffd13b" stroke="#ffd13b" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="306" y="308" width="34" height="20" rx="4" fill="#ff3864" stroke="#ff3864" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="348" y="308" width="34" height="20" rx="4" fill="#a855f7" stroke="#a855f7" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="390" y="308" width="34" height="20" rx="4" fill="#e6edf3" stroke="#e6edf3" stroke-opacity="0.85" stroke-width="1"/>
+  </g>
+
+  <!-- Right Pane: Fastfetch System Readout -->
+  <g>
+    <text x="636" y="118" class="mono" font-size="14" font-weight="700" fill="#00f0ff">blakie@omarchy</text>
+    <line x1="636" y1="126" x2="848" y2="126" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.8"/>
+    <text x="636" y="152" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">OS:</text>
+    <text x="726" y="152" class="mono" font-size="12.5" fill="#e6edf3">Omarchy Linux x86_64</text>
+    <text x="636" y="176" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">WM:</text>
+    <text x="726" y="176" class="mono" font-size="12.5" fill="#e6edf3">Hyprland (45deg Active Border)</text>
+    <text x="636" y="200" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Theme:</text>
+    <text x="726" y="200" class="mono" font-size="12.5" fill="#00f0ff">Blakie [Dark Black / Cyber Cool]</text>
+    <text x="636" y="224" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Handle:</text>
+    <text x="726" y="224" class="mono" font-size="12.5" fill="#e6edf3">github.com/idrisharis12</text>
+    <text x="636" y="248" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Org:</text>
+    <text x="726" y="248" class="mono" font-size="12.5" fill="#e6edf3">Anarchy Security Enterprise · Devselves</text>
+    <text x="636" y="272" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Arsenal:</text>
+    <text x="726" y="272" class="mono" font-size="12.5" fill="#e6edf3">Python · Go · GDScript · Bash · Nix</text>
+    <text x="636" y="296" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Terminal:</text>
+    <text x="726" y="296" class="mono" font-size="12.5" fill="#e6edf3">Alacritty / Foot / Ghostty</text>
+    <text x="636" y="320" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff">Status:</text>
+    <circle cx="731" cy="316" r="4" fill="#00f59b" class="pulse-dot"/>
+    <text x="743" y="320" class="mono" font-size="12.5" font-weight="600" fill="#00f59b">Shipping tools, audits &amp; games</text>
+  </g>
+</svg>

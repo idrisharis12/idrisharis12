@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Blakie Dark Cyber Omarchy OS Banner" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Blakie Profile Banner" width="100%" />
 
 <br />
 
@@ -10,16 +10,16 @@
       <img src="./assets/blakie-cat.gif" alt="Blakie Animated Pixel Cat" width="136" />
     </td>
     <td align="left">
-      <h3><code>// BLAKIE :: OMARCHY OS — DARK CYBER</code></h3>
+      <h3><code>// BLAKIE</code></h3>
       <p>
-        Security researcher, terminal systems builder, and indie Godot 4 game developer.<br />
-        Crafting zero-buffering CLI tools, automated web recon pipelines, and custom Omarchy Linux environments.
+        Cybersecurity researcher, game developer, and software developer.
       </p>
       <p>
-        <a href="https://github.com/anarchy-security-enterprise"><img src="https://img.shields.io/badge/ORG-Anarchy_Security_Enterprise-00f0ff?style=for-the-badge&labelColor=08080a" alt="Anarchy Security Enterprise" /></a>
-        <a href="https://github.com/devselves"><img src="https://img.shields.io/badge/TEAM-Devselves-0077ff?style=for-the-badge&labelColor=08080a" alt="Devselves" /></a>
-        <a href="https://github.com/idrisharis12?tab=repositories"><img src="https://img.shields.io/badge/OS-Omarchy_Linux_%2F_Hyprland-00f59b?style=for-the-badge&labelColor=08080a" alt="Omarchy Linux" /></a>
-        <a href="https://github.com/idrisharis12"><img src="https://img.shields.io/badge/HANDLE-%40idrisharis12-ff3864?style=for-the-badge&labelColor=08080a" alt="@idrisharis12" /></a>
+        <a href="https://github.com/anarchy-security-enterprise"><img src="./assets/badge-ase.svg" height="28" alt="Org: Anarchy Security Enterprise" /></a>
+        &nbsp;
+        <a href="https://github.com/devselves"><img src="./assets/badge-devselves.svg" height="28" alt="Team: Devselves" /></a>
+        &nbsp;
+        <a href="https://github.com/idrisharis12"><img src="./assets/badge-github.svg" height="28" alt="GitHub: @idrisharis12" /></a>
       </p>
     </td>
   </tr>
@@ -58,14 +58,7 @@
 <img src="./assets/stack-matrix.svg" alt="Blakie Tech Arsenal" width="100%" />
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
 
-### `🎨 BLAKIE OMARCHY THEME PALETTE`
-
-<img src="./assets/theme-palette.svg" alt="Blakie Omarchy Theme Palette" width="100%" />
-
-<br />
-
-<img src="./assets/footer.svg" alt="Blakie Dark Cyber Footer" width="100%" />
+<img src="./assets/footer.svg" alt="Blakie Footer" width="100%" />
 
 </div>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 28" width="268" height="28" role="img" aria-label="ORG: Anarchy Security Enterprise">
+  <defs>
+    <clipPath id="b-clip">
+      <rect x="1" y="1" width="266" height="26" rx="6"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <g clip-path="url(#b-clip)">
+    <rect x="0" y="0" width="42" height="28" fill="#101216"/>
+    <rect x="42" y="0" width="226" height="28" fill="#141e2e"/>
+  </g>
+  <rect x="1" y="1" width="266" height="26" rx="6" fill="none" stroke="#00f0ff" stroke-opacity="0.75" stroke-width="1.2"/>
+  <line x1="42" y1="1" x2="42" y2="27" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="21.0" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#94a3b8">ORG</text>
+  <text x="155.0" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00f0ff">Anarchy Security Enterprise</text>
+</svg>

@@ -89,25 +89,25 @@
   <text x="905" y="22" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">sys://language-matrix — public repos</text>
 
   <text x="634" y="56" class="mono" font-size="12" font-weight="700" fill="#e6edf3">Python</text>
-  <text x="1176" y="56" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#00f0ff">37.2%</text>
+  <text x="1176" y="56" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#00f0ff">36.9%</text>
   <rect x="634" y="64" width="542" height="10" rx="5" fill="#141e2e"/>
-  <rect x="634" y="64" width="202" height="10" rx="5" fill="#00f0ff"/>
+  <rect x="634" y="64" width="200" height="10" rx="5" fill="#00f0ff"/>
   <text x="634" y="94" class="mono" font-size="12" font-weight="700" fill="#e6edf3">HTML</text>
-  <text x="1176" y="94" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#00f59b">29.1%</text>
+  <text x="1176" y="94" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#00f59b">28.8%</text>
   <rect x="634" y="102" width="542" height="10" rx="5" fill="#141e2e"/>
-  <rect x="634" y="102" width="158" height="10" rx="5" fill="#00f59b"/>
+  <rect x="634" y="102" width="156" height="10" rx="5" fill="#00f59b"/>
   <text x="634" y="132" class="mono" font-size="12" font-weight="700" fill="#e6edf3">TypeScript</text>
-  <text x="1176" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">16.5%</text>
+  <text x="1176" y="132" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">16.3%</text>
   <rect x="634" y="140" width="542" height="10" rx="5" fill="#141e2e"/>
-  <rect x="634" y="140" width="89" height="10" rx="5" fill="#38bdf8"/>
+  <rect x="634" y="140" width="88" height="10" rx="5" fill="#38bdf8"/>
   <text x="634" y="170" class="mono" font-size="12" font-weight="700" fill="#e6edf3">Go</text>
-  <text x="1176" y="170" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ffd13b">8.8%</text>
+  <text x="1176" y="170" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ffd13b">8.7%</text>
   <rect x="634" y="178" width="542" height="10" rx="5" fill="#141e2e"/>
-  <rect x="634" y="178" width="48" height="10" rx="5" fill="#ffd13b"/>
+  <rect x="634" y="178" width="47" height="10" rx="5" fill="#ffd13b"/>
   <text x="634" y="208" class="mono" font-size="12" font-weight="700" fill="#e6edf3">JavaScript</text>
-  <text x="1176" y="208" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a855f7">5.1%</text>
+  <text x="1176" y="208" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#a855f7">6.0%</text>
   <rect x="634" y="216" width="542" height="10" rx="5" fill="#141e2e"/>
-  <rect x="634" y="216" width="27" height="10" rx="5" fill="#a855f7"/>
+  <rect x="634" y="216" width="33" height="10" rx="5" fill="#a855f7"/>
   <text x="634" y="246" class="mono" font-size="12" font-weight="700" fill="#e6edf3">Shell</text>
   <text x="1176" y="246" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ff3864">1.8%</text>
   <rect x="634" y="254" width="542" height="10" rx="5" fill="#141e2e"/>
@@ -115,5 +115,5 @@
 
   <circle cx="639" cy="297" r="3.5" fill="#00f59b" class="pulse-dot"/>
   <text x="650" y="301" class="mono" font-size="10.5" fill="#94a3b8">Live GraphQL sync · Public owner repos only</text>
-  <text x="1176" y="301" text-anchor="end" class="mono" font-size="10.5" fill="#5c6b7e">Updated 2026-12-06 05:33 UTC</text>
+  <text x="1176" y="301" text-anchor="end" class="mono" font-size="10.5" fill="#5c6b7e">Updated 2026-12-06 19:48 UTC</text>
 </svg>

@@ -115,5 +115,5 @@
 
   <circle cx="639" cy="297" r="3.5" fill="#00f59b" class="pulse-dot"/>
   <text x="650" y="301" class="mono" font-size="10.5" fill="#94a3b8">Live GraphQL sync · Public owner repos only</text>
-  <text x="1176" y="301" text-anchor="end" class="mono" font-size="10.5" fill="#5c6b7e">Updated 2026-12-08 01:10 UTC</text>
+  <text x="1176" y="301" text-anchor="end" class="mono" font-size="10.5" fill="#5c6b7e">Updated 2026-12-08 22:59 UTC</text>
 </svg>
